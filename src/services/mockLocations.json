@@ -1,0 +1,26 @@
+[
+  {
+    "mobile": "9876543210",
+    "ip": "103.25.59.45",
+    "city": "New Delhi",
+    "country": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+  },
+  {
+    "mobile": "9123456789",
+    "ip": "172.217.31.142",
+    "city": "Bangalore",
+    "country": "India",
+    "lat": 12.9716,
+    "lng": 77.5946
+  },
+  {
+    "mobile": "9988776655",
+    "ip": "49.36.22.101",
+    "city": "Mumbai",
+    "country": "India",
+    "lat": 19.076,
+    "lng": 72.8777
+  }
+]

@@ -1,0 +1,7 @@
+.form { display:flex; flex-direction:column; }
+.label { font-size: 0.95rem; margin-bottom: 6px; }
+.input { padding: 10px 12px; border-radius:8px; border:1px solid #e5e7eb; font-size:1rem; }
+.button { background: var(--accent); color: white; border: none; padding: 10px 14px; border-radius:8px; cursor:pointer; }
+.secondary { border: 1px solid #e5e7eb; background: transparent; padding: 10px 12px; border-radius:8px; cursor:pointer; }
+.error { color: crimson; margin-top:8px; }
+.hint { margin-top:10px; font-size:0.85rem; color: #6b7280; }
